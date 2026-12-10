@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jerrymarshall960.github.io/portfolio/sitemap.xml
+Sitemap: https://williamwekesa.vercel.app/sitemap.xml
