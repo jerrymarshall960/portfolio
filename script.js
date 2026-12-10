@@ -10,24 +10,6 @@
   $("intro").textContent = PROFILE.intro;
   $("hero-role").textContent = `${PROFILE.role} · ${PROFILE.location}`;
 
-  /* Photo: try assets/william.jpg, then william.jpg. If both are missing,
-     hide the figure so the page never shows a broken image. */
-  const aboutImg = document.querySelector(".about-photo img");
-  if (aboutImg) {
-    const PHOTO_PATHS = ["assets/william.jpg", "william.jpg"];
-    let pathIndex = 0;
-    const hidePhoto = () => {
-      const figure = aboutImg.closest("figure");
-      if (figure) figure.style.display = "none";
-    };
-    aboutImg.addEventListener("error", () => {
-      pathIndex += 1;
-      if (pathIndex < PHOTO_PATHS.length) aboutImg.src = PHOTO_PATHS[pathIndex];
-      else hidePhoto();
-    });
-    aboutImg.src = PHOTO_PATHS[0];
-  }
-
   /* Logo: shows your picture when PROFILE.logo is set, otherwise the W mark */
   if (PROFILE.logo) {
     const logo = $("brand-logo");
@@ -44,6 +26,13 @@
     el.href = profileUrl;
     if (id === "footer-github") el.textContent = `github.com/${PROFILE.github}`;
   });
+
+  /* Photo: hide the frame if the picture is missing */
+  const photo = document.querySelector(".about-photo");
+  if (photo) {
+    const img = photo.querySelector("img");
+    if (img) img.addEventListener("error", () => { photo.hidden = true; });
+  }
 
   $("contact-email").href = mailUrl;
   $("hero-email").href = mailUrl;

@@ -41,27 +41,32 @@ show the card and the code link, but GitHub blocks the extra details.
 
 To change the account, set `PROFILE.github` in `projects.js`.
 
+## Before you publish
+
+1. Put your real email in `PROFILE.email` in `projects.js`.
+2. Check the descriptions of your projects and make them your own.
+3. Add live links for any site that is running.
+
 ## Your photo
 
-Your picture belongs at `assets/william.jpg`. It shows in the About section. If
-the file is missing, that section hides itself and the page still works.
+Your picture is `william.jpeg`. It shows in the About section. To use a
+new photo, replace that file and keep the same name. Keep the photo tall, about
+2 by 3, so it fits the space.
 
 The green **W** stays as your logo. To use your picture as the logo later, add
-its path to `logo` in `projects.js`, for example `logo: "assets/william.jpg"`.
+its path to `logo` in `projects.js`, for example `logo: "william.jpeg"`.
 
 ## Being found on Google
 
-Your address is set to `https://jerrymarshall960.github.io/portfolio/` in
-`index.html`, `robots.txt` and `sitemap.xml`. If you move the site, change it in
-those three files.
+The page already has a title, a description, a schema block for Google,
+`robots.txt` and `sitemap.xml`. Two steps are yours:
 
-Then ask Google to look at the site:
-
-1. Open `search.google.com/search-console` and add the site as a **URL prefix**.
-2. Verify it with the HTML file Google gives you.
-3. Open **Sitemaps**, type `sitemap.xml`, and click **Submit**.
-4. Open **URL inspection**, paste the home page address, and click **Request
-   indexing**.
+1. **Your address is already set** to
+   `https://jerrymarshall960.github.io/portfolio/`. If you use another address,
+   replace it in `index.html`, `robots.txt` and `sitemap.xml`.
+2. **Ask Google to look at it.** Open `search.google.com/search-console`, add
+   your site, verify it, then submit `https://YOUR-SITE/sitemap.xml`. Indexing
+   can take a few days.
 
 Google ignores the `keywords` meta tag, so it is only a reminder of your terms.
 What counts is the title, the description, the headings, the real text, and
@@ -82,6 +87,7 @@ list at the bottom of the page; Google treats that as spam.
 
 ## Publish on GitHub Pages
 
-1. Push these files to the `main` branch.
-2. In the repo: **Settings → Pages → Source: Deploy from a branch, main / root**.
-3. The site goes live at `https://jerrymarshall960.github.io/portfolio/`.
+1. Create a repository, for example `portfolio`.
+2. Push these files to the `main` branch.
+3. In the repo: **Settings → Pages → Source: main / root**.
+4. The site goes live at `https://jerrymarshall960.github.io/portfolio/`.
