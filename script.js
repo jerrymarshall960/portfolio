@@ -10,6 +10,17 @@
   $("intro").textContent = PROFILE.intro;
   $("hero-role").textContent = `${PROFILE.role} · ${PROFILE.location}`;
 
+  /* Photo: if the file is missing, hide the box so no broken image shows */
+  const aboutImg = document.querySelector(".about-photo img");
+  if (aboutImg) {
+    const hidePhoto = () => {
+      const figure = aboutImg.closest("figure");
+      if (figure) figure.style.display = "none";
+    };
+    aboutImg.addEventListener("error", hidePhoto);
+    if (aboutImg.complete && aboutImg.naturalWidth === 0) hidePhoto();
+  }
+
   /* Logo: shows your picture when PROFILE.logo is set, otherwise the W mark */
   if (PROFILE.logo) {
     const logo = $("brand-logo");
