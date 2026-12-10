@@ -85,6 +85,12 @@ Put your name with these terms in your title, CV and LinkedIn headline:
 Use each term only where it reads as normal English. Do not repeat a term in a
 list at the bottom of the page; Google treats that as spam.
 
+## Publish on Vercel
+
+The repo is connected to Vercel. The live copy is
+`https://portfolio-william-jerrymarshall960.vercel.app/`. Each push to `main`
+builds a new copy. There is no build step, so no settings are needed.
+
 ## Publish on GitHub Pages
 
 1. Create a repository, for example `portfolio`.
