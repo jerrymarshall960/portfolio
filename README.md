@@ -62,7 +62,7 @@ The page already has a title, a description, a schema block for Google,
 `robots.txt` and `sitemap.xml`. Two steps are yours:
 
 1. **Your address is already set** to
-   `https://jerrymarshall960.github.io/portfolio/`. If you use another address,
+   `https://williamwekesa.vercel.app/`. If you use another address,
    replace it in `index.html`, `robots.txt` and `sitemap.xml`.
 2. **Ask Google to look at it.** Open `search.google.com/search-console`, add
    your site, verify it, then submit `https://YOUR-SITE/sitemap.xml`. Indexing
@@ -87,9 +87,9 @@ list at the bottom of the page; Google treats that as spam.
 
 ## Publish on Vercel
 
-The repo is connected to Vercel. The live copy is
-`https://portfolio-william-jerrymarshall960.vercel.app/`. Each push to `main`
-builds a new copy. There is no build step, so no settings are needed.
+The repo is connected to Vercel. The live site is
+`https://williamwekesa.vercel.app/`. Each push to `main` builds a new copy.
+There is no build step, so no settings are needed.
 
 ## Publish on GitHub Pages
 
